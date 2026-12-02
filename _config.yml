@@ -24,6 +24,7 @@ exclude:
   - CLAUDE.md
   - Gemfile
   - Gemfile.lock
+  - assets/img/zahra-mohajeri.jpg   # uncropped original (ear visible): kept in the repo, not published
 collections:
   rooznevesht:
     output: true
