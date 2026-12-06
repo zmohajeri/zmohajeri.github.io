@@ -85,7 +85,8 @@ Story excerpt (`_boresh/…`): `title`, `heading` (she asked Claude to choose on
 ## Privacy
 
 - Never write where she lives (city or country) anywhere on the site.
-- Do not publish her email address. Contact on the site is only the Telegram channel link.
+- Do not publish her email address.
+- Her course papers may carry the name "Lara Mohajerikashani" (hers). Never put that name on the site; posts are hers by default. Also strip mentions of a specific local library system (e.g. "TPL"), since they reveal where she lives. Contact on the site is only the Telegram channel link.
 - Her photos: never show the ear. About pages, schema.org and the default share image use `assets/img/zahra-mohajeri-portrait.jpg` (4:5 crop); the home cover uses `zahra-mohajeri-cover.jpg` (square crop). `zahra-mohajeri.jpg` is the uncropped original; it stays in the repo but is excluded from the published site (`exclude` in `_config.yml`) so search engines drop it. Never reference it.
 - Bios: the English About page includes membership in the International Association of Professional Writers and Editors; the Persian one does not (her choice). No software skills list (Photoshop/Premiere etc.) in either.
 
