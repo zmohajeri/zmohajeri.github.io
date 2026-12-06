@@ -67,7 +67,7 @@ Sing the goodbye song with simple hand motions. Thank the children for joining t
 
 ## After story time: books to browse
 
-A few more books on the theme for children and their grown-ups to look at after the program.
+Ten more books on the theme for children and their grown-ups to look at after the program.
 
 **Barton, B. (2001). *My car* (B. Barton, Illus.). Greenwillow Books.**  
 Sam shows us his car and how carefully he drives, stopping for people and reading signs. At the end, he drives to work and becomes the bus driver, which connects cars and buses in our transportation theme.  
@@ -80,3 +80,31 @@ When a big dump truck gets stuck in the mud, Little Blue and his farm animal fri
 **Light, S. (2012). *Trains go* (S. Light, Illus.). Chronicle Books.**  
 Eight different trains speed across the long pages, each with its own sound, like "chugga chugga choo choo" and "clang clang toot toot." Children can make the train sounds together, which keeps trains in our transportation storytime.  
 <small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/steve-light/trains-go/) (July 1, 2012) and [*School Library Journal*](https://www.slj.com/review/trains-go) (March 2012).</small>
+
+**Barton, B. (2014). *My bus* (B. Barton, Illus.). Greenwillow Books.**  
+Joe the bus driver picks up cats and dogs and drops them off at a boat, a train, and a plane. The story adds buses and simple counting to our transportation theme.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/byron-barton/my-bus/) (February 1, 2014) and [*The Horn Book Magazine*](https://www.hbook.com/story/review-bus) (March/April 2014).</small>
+
+**Fleming, C. (2015). *Bulldozer's big day* (E. Rohmann, Illus.). Atheneum Books for Young Readers.**  
+On his birthday, Bulldozer asks each machine at the construction site to play, but they are all too busy, until they surprise him with a giant cake. Children meet many construction vehicles and the work each one does.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/candace-fleming/bulldozers-big-day/) (March 15, 2015) and [*School Library Journal*](https://www.schoollibraryjournal.com/review/bulldozers-big-day) (March 2015).</small>
+
+**Lyon, G.E. (2013). *Planes fly!* (M. Wiggins, Illus.). Atheneum Books for Young Readers.**  
+This rhyming book shows many kinds of airplanes and what it feels like to fly. It adds air travel to our transportation theme.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/george-ella-lyon/planes-fly/) (July 15, 2013) and [*School Library Journal*](https://www.schoollibraryjournal.com/review/planes-fly) (July 2013).</small>
+
+**Dewdney, A. (2017). *Little Excavator* (A. Dewdney, Illus.). Viking.**  
+Little E wants to help the big machines build a new park, but he is too small, until he finds a job only he can do. Children learn construction vehicle names and see that small helpers matter too.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/anna-dewdney/little-excavator/) (April 1, 2017) and [*School Library Journal*](https://www.schoollibraryjournal.com/review/little-excavator) (June 2017).</small>
+
+**Austin, M. (2015). *Fire engine no. 9* (M. Austin, Illus.). Random House.**  
+Firefighters jump into their fire engine, follow the smoke, and work together to put out a fire. The loud sound words let children join in with the sirens and engine noises.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/mike-austin/fire-engine-no-9/) (July 15, 2015) and [*School Library Journal*](https://www.schoollibraryjournal.com/review/fire-engine-no-9) (July 2015).</small>
+
+**Burach, R. (2018). *Truck full of ducks* (R. Burach, Illus.). Scholastic.**  
+Bernie the delivery dog drives a truck full of silly ducks around town, trying to find out who ordered them. The funny story brings delivery trucks into our transportation theme.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/ross-burach/truck-full-of-ducks/) (January 15, 2018) and [*School Library Journal*](https://www.schoollibraryjournal.com/review/truck-full-of-ducks) (February 2018).</small>
+
+**Rosen, M. (2015). *The bus is for us!* (G. Tyler, Illus.). Candlewick Press.**  
+Children imagine riding bikes, boats, horses, and even a fish, but they agree the bus is best because everyone can ride together. It connects to our Wheels on the Bus song.  
+<small>Reviewed in [*Kirkus Reviews*](https://www.kirkusreviews.com/book-reviews/michael-rosen/the-bus-is-for-us/) (January 15, 2015) and *Booklist* (March 15, 2015).</small>
