@@ -1,6 +1,6 @@
 ---
 title: "When Other People's Pain Comes Home With You"
-date: 2026-12-08 10:00:00 -0500
+date: 2026-12-18 10:00:00 -0500
 cover: "/assets/img/covers/when-other-peoples-pain-comes-home-with-you.jpg"
 image: "/assets/img/covers/when-other-peoples-pain-comes-home-with-you.jpg"
 excerpt: "If you work with people, you hear hard stories. Some days you go home carrying stories that are not yours."
